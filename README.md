@@ -1,14 +1,14 @@
 # TesseraGrid Lab for Apple Platforms
 
 <!-- hbu-portfolio-badges -->
-[![Apple build](https://github.com/James-HoneyBadger/Tessera_Grid_Apple/actions/workflows/apple-build.yml/badge.svg?branch=main)](https://github.com/James-HoneyBadger/Tessera_Grid_Apple/actions/workflows/apple-build.yml) [![License](https://img.shields.io/github/license/James-HoneyBadger/Tessera_Grid_Apple)](https://github.com/James-HoneyBadger/Tessera_Grid_Apple/blob/main/LICENSE)
+[![Apple build](https://github.com/HoneyBadgerUniverseLLC/Tessera_Grid_Apple/actions/workflows/apple-build.yml/badge.svg?branch=main)](https://github.com/HoneyBadgerUniverseLLC/Tessera_Grid_Apple/actions/workflows/apple-build.yml) [![License](https://img.shields.io/github/license/HoneyBadgerUniverseLLC/Tessera_Grid_Apple)](https://github.com/HoneyBadgerUniverseLLC/Tessera_Grid_Apple/blob/main/LICENSE)
 <!-- /hbu-portfolio-badges -->
 
 [![Download on the App Store](docs/assets/app-store.svg)](https://apps.apple.com/us/app/tesseragrid-lab/id6846962721)
 
 TesseraGrid Lab is a cellular automata simulator for **iPhone and iPad**. Start with a glider, draw your own pattern, or change the rules and watch the grid evolve one generation at a time.
 
-[Tessera_Grid_Apple](https://github.com/James-HoneyBadger/Tessera_Grid_Apple) is James Temple’s personal Apple project. It pairs a SwiftUI interface with the MIT-licensed Rust engine from [Honey Badger Universe LLC’s TesseraGrid](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid).
+[Tessera_Grid_Apple](https://github.com/HoneyBadgerUniverseLLC/Tessera_Grid_Apple) is the Apple edition maintained in the Honey Badger Universe LLC portfolio. It pairs a SwiftUI interface with the MIT-licensed Rust engine from [Honey Badger Universe LLC’s TesseraGrid](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid).
 
 ## Platform support
 
@@ -48,4 +48,4 @@ TesseraGrid Lab is available under the [MIT license](LICENSE). See [UPSTREAM.md]
 
 [App support](https://honeybadgeruniverse.com/apps/tesseragrid-lab/support.html) · [Privacy policy](https://honeybadgeruniverse.com/apps/tesseragrid-lab/privacy.html)
 
-Maintained by James Temple as a personal project; existing copyright and third-party license notices remain in effect.
+Maintained in the Honey Badger Universe LLC GitHub portfolio; existing copyright and third-party license notices remain in effect.
